@@ -1,0 +1,1038 @@
+<!DOCTYPE html>
+<html lang="zh-CN" id="htmlLang">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yixin Technology - Professional IC Packaging and Testing Services</title>
+    <meta name="description" content="Wuxi Yixin Technology Co., Ltd. provides professional integrated circuit chip packaging and testing services, independent third-party testing solutions">
+    <meta name="keywords" content="integrated circuit,chip packaging,chip testing,semiconductor,Yixin Technology">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <!-- 顶部导航栏 -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <div class="logo-wrapper" onclick="window.location.href='#home'">
+                        <img src="宜欣科技公司logo（X宜欣科技）.png" alt="YIXIN TECHNOLOGY 宜欣科技" class="logo">
+                    </div>
+                    
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="#home" class="nav-link active"></a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a href="#services" class="nav-link">Services</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#wafer-test">CP测试</a></li>
+                            <li><a href="#final-test">FT测试</a></li>
+                            <li><a href="#reliability-test">Reliability Test</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#products" class="nav-link">Products</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a href="#company-news" class="nav-link">News</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#company-news">Company News</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a href="#about" class="nav-link">About</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#company-profile">Company Profile</a></li>
+                            <li><a href="#corporate-culture">Corporate Culture</a></li>
+                            <li><a href="#qualifications">Qualifications</a></li>
+                            <li><a href="#development-history">Development History</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#careers" class="nav-link">Careers</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact" class="nav-link">Contact</a>
+                    </li>
+                </ul>
+                <div class="nav-extras">
+                    <div class="search-container">
+                        <button class="search-icon-btn" id="searchIconBtn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M21 21L16.514 16.506L21 21ZM19 10.5C19 15.194 15.194 19 10.5 19C5.806 19 2 15.194 2 10.5C2 5.806 5.806 2 10.5 2C15.194 2 19 5.806 19 10.5Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="language-switch">
+                        <div class="language-dropdown">
+                            <button class="language-btn" id="languageBtn">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5"/>
+                                    <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10A15.3 15.3 0 0 1 8 12 15.3 15.3 0 0 1 12 2z" stroke="currentColor" stroke-width="1.5"/>
+                                    <path d="M2 12h20" stroke="currentColor" stroke-width="1.5"/>
+                                </svg>
+                            </button>
+                            <div class="language-menu" id="languageMenu">
+                                <div class="language-option active" data-lang="zh">
+                                    <span class="lang-text">中文</span>
+                                </div>
+                                <div class="language-option" data-lang="en">
+                                    <span class="lang-text">English</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="mobile-menu-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- 主要内容区域 -->
+    <main>
+        <!-- 英雄区域 -->
+        <section id="home" class="hero-section">
+            <div class="hero-slider">
+                <div class="hero-slide hero-slide-fullscreen active">
+                    <div class="hero-image-fullscreen">
+                        <img src="集成电路宜欣科技logo图片.png" srcset="集成电路宜欣科技logo图片.png 1x, 集成电路宜欣科技logo图片.png 2x" sizes="100vw" alt="YIXIN TECHNOLOGY 芯片" loading="eager" decoding="async">
+                    </div>
+                    <!-- 覆盖文字：仅新增该元素，不修改其它结构/脚本 -->
+                    <div class="hero-content">
+                        <p class="hero-overlay-text" style="color:#830000; font-size:4.5rem; transform: translate(-180px, 180px);">宜欣制造  一芯智造</p>
+                    </div>
+                </div>
+                <div class="hero-slide hero-slide-fullscreen">
+                    <div class="hero-image-fullscreen">
+                        <img src="蓝色光点圆形+节点线路.png" alt="集成电路测试">
+                    </div>
+                    <div class="hero-content hero-content-overlay">
+        <h1 class="hero-title">专业集成电路测试服务</h1>
+                        <p class="hero-subtitle">测试服务提供高效专业的解决方案</p>
+                        <div class="hero-buttons">
+                            <a href="#services" class="btn btn-primary">了解服务</a>
+                            <a href="#contact" class="btn btn-secondary">联系我们</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-indicators">
+                <span class="indicator active" data-slide="0"></span>
+                <span class="indicator" data-slide="1"></span>
+            </div>
+        </section>
+
+
+        <!-- Testing Services Detail Section -->
+        <section id="services" class="services-detail-section full-screen-desktop">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">解决方案</h2>
+                    <p class="section-subtitle">专业的集成电路测试服务，全方位保障产品质量</p>
+                </div>
+                
+                
+                
+                <!-- 晶圆测试 -->
+                <div id="wafer-test" class="service-detail">
+                    <div class="service-detail-header">
+                        <h3 class="service-detail-title">CP测试</h3>
+                        <p class="service-detail-subtitle">-55℃至200℃的晶圆级三温测试</p>
+                    </div>
+                    <div class="service-detail-content">
+                        <div class="service-detail-grid">
+                        </div>
+                        
+                        <!-- 英雄页面容器 -->
+                        <div class="hero-pages-container">
+                            <div class="hero-pages-wrapper">
+                                <!-- 英雄页面1: TEL探针机 -->
+                                <div class="hero-page active" data-hero="5">
+                                    <div class="hero-content">
+                                        <div class="hero-image-section">
+                                            <!-- 预留机器图片区域 -->
+                                            <div class="machine-image-placeholder">
+                                                <img src="TEL.png" alt="TEL探针机" class="machine-image">
+                                            </div>
+                                        </div>
+                                        <div class="hero-info-section">
+                                            <h4 class="hero-title">TEL探针机</h4>
+                                            <div class="hero-description">
+                                                <p>Room/Hot/Cold-55~200℃</p>
+                                                <ul class="hero-features">
+                                                    <li>8~12寸</li>
+                                                    <li>CP</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <!-- 英雄页面2: TSK探针机 -->
+                                <div class="hero-page" data-hero="6">
+                                    <div class="hero-content">
+                                        <div class="hero-image-section">
+                                            <!-- 预留机器图片区域 -->
+                                            <div class="machine-image-placeholder">
+                                                <img src="TSK.png" alt="TSK探针机" class="machine-image">
+                                            </div>
+                                        </div>
+                                        <div class="hero-info-section">
+                                            <h4 class="hero-title">TSK探针机</h4>
+                                            <div class="hero-description">
+                                                <p>Room/Hot/Cold-55~200℃</p>
+                                                <ul class="hero-features">
+                                                    <li>8~12寸</li>
+                                                    <li>CP</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <!-- 英雄页面3: Chang Chuan探针机 -->
+                                <div class="hero-page" data-hero="7">
+                                    <div class="hero-content">
+                                        <div class="hero-image-section">
+                                            <!-- 预留机器图片区域 -->
+                                            <div class="machine-image-placeholder">
+                                                <img src="Chang Chuan.png" alt="Chang Chuan探针机" class="machine-image">
+                                            </div>
+                                        </div>
+                                        <div class="hero-info-section">
+                                            <h4 class="hero-title">Chang Chuan探针机</h4>
+                                            <div class="hero-description">
+                                                <p>Room/Hot/Cold/Room~150℃</p>
+                                                <ul class="hero-features">
+                                                    <li>8~12寸</li>
+                                                    <li>CP</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <!-- 英雄页面4: SIDEA探针机 -->
+                                <div class="hero-page" data-hero="8">
+                                    <div class="hero-content">
+                                        <div class="hero-image-section">
+                                            <!-- 预留机器图片区域 -->
+                                            <div class="machine-image-placeholder">
+                                                <img src="SIDEA.png" alt="SIDEA探针机" class="machine-image">
+                                            </div>
+                                        </div>
+                                        <div class="hero-info-section">
+                                            <h4 class="hero-title">SIDEA探针机</h4>
+                                            <div class="hero-description">
+                                                <p>Room/Hot/Cold-55~200℃</p>
+                                                <ul class="hero-features">
+                                                    <li>8~12寸</li>
+                                                    <li>CP</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- 页面指示圆点 -->
+                            <div class="hero-pagination">
+                                <div class="hero-dot active" data-page="0"></div>
+                                <div class="hero-dot" data-page="1"></div>
+                                <div class="hero-dot" data-page="2"></div>
+                                <div class="hero-dot" data-page="3"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 成品测试 -->
+                <div id="final-test" class="service-detail">
+                    <div class="service-detail-header">
+                        <h3 class="service-detail-title">FT测试</h3>
+                        <p class="service-detail-subtitle">-55℃至175℃的车规级三温测试</p>
+                    </div>
+                    <div class="service-detail-content">
+                        <div class="service-detail-grid">
+                        </div>
+                        
+                        <!-- 英雄页面容器 -->
+                        <div class="hero-pages-container">
+                            <div class="hero-pages-wrapper">
+                                <!-- 英雄页面1: 平移式三温分选机 -->
+                                <div class="hero-page active" data-hero="1">
+                                    <div class="hero-content">
+                                        <div class="hero-image-section">
+                                            <!-- 预留机器图片区域 -->
+                                            <div class="machine-image-placeholder">
+                                                <img src="长川C6800T HCHC-6800T .png" alt="平移式三温分选机" class="machine-image">
+                                            </div>
+                                        </div>
+                                        <div class="hero-info-section">
+                                            <h4 class="hero-title">平移式三温分选机</h4>
+                                            <div class="hero-description">
+                                                <p>Room/Hot/Cold
+-55~175℃Tj</p>
+                                                <ul class="hero-features">
+                                                    <li>DFN2X2~40X40,QFP,LGA,BGA,SOP,MSOP,TSSOP系列</li>
+                                                    <li>FT-PNP、Tray in、Tray out、Bowl in、Tray and Bowl out、Tube in、Tube out</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <!-- 英雄页面2: 转盘式测编一体机 -->
+                                <div class="hero-page" data-hero="2">
+                                    <div class="hero-content">
+                                        <div class="hero-image-section">
+                                            <!-- 预留机器图片区域 -->
+                                            <div class="machine-image-placeholder">
+                                                <img src="深科达SKD9X0.jpg" alt="转盘式测编一体机" class="machine-image">
+                                            </div>
+                                        </div>
+                                        <div class="hero-info-section">
+                                            <h4 class="hero-title">转盘式测编一体机</h4>
+                                            <div class="hero-description">
+                                                <p>Room</p>
+                                                <ul class="hero-features">
+                                                    <li>QFN1X1~QFN8X8,DFN,SOP,SOT</li>
+                                                    <li>FT-Turret、Bowl in、Tray and Bowl out</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <!-- 英雄页面3: 重力式测编一体机 -->
+                                <div class="hero-page" data-hero="3">
+                                    <div class="hero-content">
+                                        <div class="hero-image-section">
+                                            <!-- 预留机器图片区域 -->
+                                            <div class="machine-image-placeholder">
+                                                <img src="长川C9.jpg" alt="重力式测编一体机" class="machine-image" style="object-fit: contain; object-position: center; width: 100%; height: 100%;">
+                                            </div>
+                                        </div>
+                                        <div class="hero-info-section">
+                                            <h4 class="hero-title">重力式测编一体机</h4>
+                                            <div class="hero-description">
+                                                <p>Room</p>
+                                                <ul class="hero-features">
+                                                    <li>TSSOP系列</li>
+                                                    <li>FT-Gravity、Bowl in、Tray and Bowl out</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <!-- 英雄页面4: 平移式托盘光检编带机 -->
+                                <div class="hero-page" data-hero="4">
+                                    <div class="hero-content">
+                                        <div class="hero-image-section">
+                                            <!-- 预留机器图片区域 -->
+                                            <div class="machine-image-placeholder">
+                                                <img src="VIS T6 EVO2A.jpg" alt="平移式托盘光检编带机" class="machine-image" style="object-fit: contain; object-position: center; width: 100%; height: 100%;">
+                                            </div>
+                                        </div>
+                                        <div class="hero-info-section">
+                                            <h4 class="hero-title">平移式托盘光检编带机</h4>
+                                            <div class="hero-description">
+                                                <p>Room</p>
+                                                <ul class="hero-features">
+                                                    <li>QFN3X3~40X40 QFP系列,LGA,BGA系列,SOP系列</li>
+                                                    <li>LS、Tray in、Tray out</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- 页面指示圆点 -->
+                            <div class="hero-pagination">
+                                <div class="hero-dot active" data-page="0"></div>
+                                <div class="hero-dot" data-page="1"></div>
+                                <div class="hero-dot" data-page="2"></div>
+                                <div class="hero-dot" data-page="3"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 可靠性实验 -->
+                <div id="reliability-test" class="service-detail">
+                    <div class="service-detail-header">
+                        <h3 class="service-detail-title">可靠性实验</h3>
+                        <p class="service-detail-subtitle">严格的可靠性测试，确保产品长期稳定运行</p>
+                    </div>
+                    <div class="service-detail-content">
+                        <div class="service-detail-grid">
+                        </div>
+
+                        <!-- 英雄页面容器（可靠性实验，6页） -->
+                        <div class="hero-pages-container">
+                            <div class="hero-pages-wrapper">
+                                <!-- 英雄页面1：HTOL高温工作寿命 -->
+                                <div class="hero-page active" data-hero="1">
+                                    <div class="hero-content">
+                                        <div class="hero-image-section">
+                                            <div class="machine-image-placeholder">
+                                                <img src="无铅焊接热风回流焊机.png" alt="HTOL高温工作寿命" class="machine-image">
+                                            </div>
+                                        </div>
+                                        <div class="hero-info-section">
+                                            <h4 class="hero-title">无铅焊接热风回流焊机</h4>
+                                            <div class="hero-description">
+                                                <p>密封性表面贴装元器件可靠性试验的前预处理</p>
+                                                <ul class="hero-features">
+                                                    <li>室温~300℃</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- 英雄页面2：温度循环（TC） -->
+                                <div class="hero-page" data-hero="2">
+                                    <div class="hero-content">
+                                        <div class="hero-image-section">
+                                            <div class="machine-image-placeholder">
+                                                <img src="C-SAM.png" alt="温度循环（TC）" class="machine-image">
+                                            </div>
+                                        </div>
+                                        <div class="hero-info-section">
+                                            <h4 class="hero-title">C-SAM</h4>
+                                            <div class="hero-description">
+                                                <p>密封性表面贴装元器件可靠性试验的前预处理</p>
+                                                <ul class="hero-features">
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- 英雄页面3：高温存储（HTS） -->
+                                <div class="hero-page" data-hero="3">
+                                    <div class="hero-content">
+                                        <div class="hero-image-section">
+                                            <div class="machine-image-placeholder">
+                                                <img src="高加速寿命试验箱.png" alt="高温存储（HTS）" class="machine-image">
+                                            </div>
+                                        </div>
+                                        <div class="hero-info-section">
+                                            <h4 class="hero-title">高加速寿命试验箱</h4>
+                                            <div class="hero-description">
+                                                <p>加速抗潮性-无偏高加速应力试验</p>
+                                                <ul class="hero-features">
+                                                    <li>110.0~140.0℃（在85%RH时）</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- 英雄页面4：HAST高加速湿热寿命 -->
+                                <div class="hero-page" data-hero="4">
+                                    <div class="hero-content">
+                                        <div class="hero-image-section">
+                                            <div class="machine-image-placeholder">
+                                                <img src="高低温湿热试验箱（蓝色）.png" alt="HAST高加速湿热寿命" class="machine-image">
+                                            </div>
+                                        </div>
+                                        <div class="hero-info-section">
+                                            <h4 class="hero-title">高低温湿热试验箱</h4>
+                                            <div class="hero-description">
+                                                <p>密封性表面贴装元器件可靠性试验的前预处理</p>
+                                                <ul class="hero-features">
+                                                    <li>-70~150℃/25~98%RH</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- 英雄页面5：THB湿热偏置 -->
+                                <div class="hero-page" data-hero="5">
+                                    <div class="hero-content">
+                                        <div class="hero-image-section">
+                                            <div class="machine-image-placeholder">
+                                                <img src="温度冲击试验箱.png" alt="THB湿热偏置" class="machine-image">
+                                            </div>
+                                        </div>
+                                        <div class="hero-info-section">
+                                            <h4 class="hero-title">温度冲击试验箱</h4>
+                                            <div class="hero-description">
+                                                <p>温度循环试验</p>
+                                                <ul class="hero-features">
+                                                    <li>高温室温度范围：60℃~220℃ 低温室温度范围：-80℃~70℃</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- 英雄页面6：LTS低温存储 -->
+                                <div class="hero-page" data-hero="6">
+                                    <div class="hero-content">
+                                        <div class="hero-image-section">
+                                            <div class="machine-image-placeholder">
+                                                <img src="高温试验箱.png" alt="LTS低温存储" class="machine-image">
+                                            </div>
+                                        </div>
+                                        <div class="hero-info-section">
+                                            <h4 class="hero-title">高温试验箱</h4>
+                                            <div class="hero-description">
+                                                <p>高温贮存寿命</p>
+                                                <ul class="hero-features">
+                                                    <li>环境温度20℃~200℃</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                
+                            </div>
+                            <!-- 页面指示圆点：6页 -->
+                            <div class="hero-pagination">
+                                <div class="hero-dot active" data-page="0"></div>
+                                <div class="hero-dot" data-page="1"></div>
+                                <div class="hero-dot" data-page="2"></div>
+                                <div class="hero-dot" data-page="3"></div>
+                                <div class="hero-dot" data-page="4"></div>
+                                <div class="hero-dot" data-page="5"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Products Section -->
+        <section id="products" class="products-section full-screen-desktop">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">产品介绍</h2>
+                    <p class="section-subtitle">我们的典型产品与解决方案</p>
+                </div>
+                <div class="products-content">
+                </div>
+            </div>
+        </section>
+
+        <!-- Company News Full Page -->
+        <section id="company-news" class="company-news-section full-screen-desktop">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">公司动态</h2>
+                    <p class="section-subtitle">企业最新资讯与公告</p>
+                </div>
+                
+                <!-- 二期工程开业英雄页 -->
+                <div class="news-hero-section">
+                    <div class="news-hero-content">
+                        <div class="news-hero-text">
+                            <div class="news-date">2025年9月1日</div>
+                            <h3 class="news-hero-title">宜欣科技二期工程项目正式开业</h3>
+                            <div class="news-hero-description">
+                                <p>这一重大举措标志着宜欣科技在晶圆三温测试、芯片成品三温测试及车规芯片可靠性试验领域的产能将迎来跨越式提升，为国内半导体产业链注入新动能。</p>
+        <p>二期工程的正式投产，不仅大幅提升了我们的生产能力，更进一步完善了我们在集成电路测试领域的服务体系，为客户提供更加全面、专业的一站式解决方案。</p>
+                            </div>
+                        </div>
+                        <div class="news-hero-image">
+                            <img src="二楼启动剪彩.jpg" alt="宜欣科技二期工程开业剪彩仪式" class="hero-image">
+                            <div class="image-caption">宜欣科技二期工程开业剪彩仪式</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="company-news-content">
+                    
+                </div>
+            </div>
+        </section>
+
+        <!-- Team Building Full Page -->
+        <!-- About Yixin Section -->
+        <section id="about" class="about-section full-screen-desktop">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">About Yixin</h2>
+                    <p class="section-subtitle">Professional integrated circuit packaging and testing service provider</p>
+                </div>
+                
+                <!-- 公司简介页面 -->
+                <div id="company-profile" class="about-page active">
+                    <div class="about-page-content">
+                        <div class="about-intro">
+                            <div class="intro-text">
+                                <h3>Company Profile</h3>
+        <p>我们成立于2022年5月17日，位于宜兴市经济技术开发区，主要从事集成电路CP测试、FT测试，公司致力于为客户提供独立第三方集成电路封测服务。</p>
+        <p>公司总部位于江苏省无锡市宜兴市经济技术开发区光电子产业园，在无锡宜兴设有测试中心，形成了完整的服务网络布局。我们拥有先进的封测设备和专业的技术团队，为客户提供高效、可靠的封测解决方案。</p>
+                            </div>
+                            <div class="intro-image">
+                                <div class="company-building">
+                                    <img src="公司大楼.jpg" alt="宜欣科技公司大楼" class="building-photo">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="company-stats">
+                            
+                        </div>
+                        <div class="company-services">
+                            <h4>Main Services</h4>
+                            <div class="services-grid">
+                                <div class="service-item">
+                                    <div class="service-icon"></div>
+                                    <h5>CP测试</h5>
+                                    <p>Professional wafer-level testing services</p>
+                                </div>
+                                <div class="service-item">
+                                    <div class="service-icon"></div>
+                                    <h5>FT测试</h5>
+                                    <p>Comprehensive chip functional testing</p>
+                                </div>
+                                <div class="service-item">
+                                    <div class="service-icon"></div>
+                                    <h5>Reliability Testing</h5>
+                                    <p>Rigorous reliability verification</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Corporate Culture -->
+                <div id="corporate-culture" class="about-page">
+                    <div class="about-page-content">
+                        <h3>Corporate Culture</h3>
+                        <div class="culture-grid">
+                            <div class="culture-item">
+                                <div class="culture-icon"></div>
+                                 <h4>Mission</h4>
+                                 <p>我们将与产业链上下游一起成长，成长为国内车规级汽车芯片测试标杆企业</p>
+                             </div>
+                             <div class="culture-item">
+                                 <div class="culture-icon"></div>
+                                 <h4>Vision</h4>
+                                 <p>我们致力于成为世界级车规芯片测试企业。</p>
+                             </div>
+                             <div class="culture-item">
+                                 <div class="culture-icon"></div>
+                                 <h4>Core Values</h4>
+                                 <p>以人为本、客户至上、务实创新、合作共赢。</p>
+                             </div>
+
+                         </div>
+                        <div class="culture-details">
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Quality Modules below Corporate Culture -->
+                <div class="about-page">
+                    <div class="about-page-content">
+                        <div class="culture-details">
+                            <div class="culture-section">
+                                <h4>质量目标</h4>
+                                <p>顾客满意度 95%</p>
+                                <p>交付及时率 100%</p>
+                                <p>我司导致的客诉 0</p>
+                                <p>审核通过率 100%</p>
+                            </div>
+                            <div class="culture-section">
+                                <h4>质量方针</h4>
+                                <p>持续为顾客提供卓越的性能，可靠的质量和优质的服务</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Qualifications -->
+                <div id="qualifications" class="about-page">
+                    <div class="about-page-content">
+                        <h3>Qualifications</h3>
+                        <div class="qualifications-grid">
+                            <div class="qualification-item">
+                                <div class="qualification-icon"></div>
+                                <h4>有害物质过程控制管理体系QC080000认证</h4>
+                                <p>通过有害物质过程控制管理体系认证，确保产品符合环保要求和国际标准。</p>
+                                <div class="cert-details">
+                                    <span class="cert-date">认证时间：2023年9月</span>
+                                </div>
+                            </div>
+                            <div class="qualification-item">
+                                <div class="qualification-icon"></div>
+                                <h4>两化融合管理体系评定证书</h4>
+                                <p>通过两化融合管理体系评定，实现信息化与工业化深度融合发展。</p>
+                                <div class="cert-details">
+                                    <span class="cert-date">认证时间：2023年10月</span>
+                                </div>
+                            </div>
+                            <div class="qualification-item">
+                                <div class="qualification-icon"></div>
+                                <h4>环境管理体系ISO 14001认证</h4>
+                                <p>通过环境管理体系认证，建立完善的环境保护和可持续发展管理体系。</p>
+                                <div class="cert-details">
+                                    <span class="cert-date">认证时间：2023年10月</span>
+                                </div>
+                            </div>
+                            <div class="qualification-item">
+                                <div class="qualification-icon"></div>
+                                <h4>职业健康安全管理体系ISO 45001认证</h4>
+                                <p>通过职业健康安全管理体系认证，保障员工健康安全和工作环境。</p>
+                                <div class="cert-details">
+                                    <span class="cert-date">认证时间：2023年10月</span>
+                                </div>
+                            </div>
+                            <div class="qualification-item">
+                                <div class="qualification-icon"></div>
+                                <h4>国际权威机构BSI的IATF 16949认证</h4>
+                                <p>通过国际汽车工作组技术规范认证，满足汽车行业质量管理要求。</p>
+                                <div class="cert-details">
+                                    <span class="cert-date">认证时间：2024年3月</span>
+                                </div>
+                            </div>
+                            <div class="qualification-item">
+                                <div class="qualification-icon"></div>
+                                <h4>质量管理体系ISO 9001认证</h4>
+                                <p>通过质量管理体系认证，确保服务质量的持续改进和客户满意度。</p>
+                                <div class="cert-details">
+                                    <span class="cert-date">认证时间：2024年3月</span>
+                                </div>
+                            </div>
+                            <div class="qualification-item">
+                                <div class="qualification-icon"></div>
+                                <h4>国家高新技术企业认证</h4>
+                                <p>获得国家高新技术企业认定，在技术创新和研发能力方面得到权威认可。</p>
+                                <div class="cert-details">
+                                    <span class="cert-date">认证时间：2024年12月</span>
+                                </div>
+                            </div>
+                            <div class="qualification-item">
+                                <div class="qualification-photo">
+                                    <img src="资质认证证书.png" alt="资质认证证书">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Development History -->
+                <div id="development-history" class="about-page">
+                    <div class="about-page-content">
+                        <h3>Development History</h3>
+                        <div class="timeline-container">
+                            <div class="timeline">
+                                <div class="timeline-item">
+                                    <div class="timeline-date">2022年5月</div>
+                                    <div class="timeline-content">
+                                        <h4>宜欣科技注册成立</h4>
+                                    </div>
+                                </div>
+                                <div class="timeline-item">
+                                    <div class="timeline-date">2022年7月</div>
+                                    <div class="timeline-content">
+                                        <h4>无锡测试中心项目开工建设</h4>
+                                    </div>
+                                </div>
+                                <div class="timeline-item">
+                                    <div class="timeline-date">2022年12月</div>
+                                    <div class="timeline-content">
+                                        <h4>无锡测试工厂开始量产</h4>
+                                    </div>
+                                </div>
+                                <div class="timeline-item">
+                                    <div class="timeline-date">2023年9月</div>
+                                    <div class="timeline-content">
+                                        <h4>通过有害物质过程控制管理体系QC0 80000认证</h4>
+                                    </div>
+                                </div>
+                                <div class="timeline-item">
+                                    <div class="timeline-date">2023年10月</div>
+                                    <div class="timeline-content">
+                                        <h4>通过两化融合管理体系评定证书</h4>
+                                    </div>
+                                </div>
+                                <div class="timeline-item">
+                                    <div class="timeline-date">2023年10月</div>
+                                    <div class="timeline-content">
+                                        <h4>通过环境管理体系ISO 14001认证</h4>
+                                    </div>
+                                </div>
+                                <div class="timeline-item">
+                                    <div class="timeline-date">2023年10月</div>
+                                    <div class="timeline-content">
+                                        <h4>通过职业健康安全管理体系ISO 45001认证</h4>
+                                    </div>
+                                </div>
+                                <div class="timeline-item">
+                                    <div class="timeline-date">2024年3月</div>
+                                    <div class="timeline-content">
+                                        <h4>通过国际权威机构BSI的IATF 16949认证</h4>
+                                    </div>
+                                </div>
+                                <div class="timeline-item">
+                                    <div class="timeline-date">2024年3月</div>
+                                    <div class="timeline-content">
+                                        <h4>通过质量管理体系ISO 9001认证</h4>
+                                    </div>
+                                </div>
+                                <div class="timeline-item">
+                                    <div class="timeline-date">2024年12月</div>
+                                    <div class="timeline-content">
+                                        <h4>通过国家高新技术企业认证</h4>
+                                    </div>
+                                </div>
+                                <div class="timeline-item">
+                                    <div class="timeline-date">2025年4月</div>
+                                    <div class="timeline-content">
+                                        <h4>测试二期项目筹备</h4>
+                                    </div>
+                                </div>
+                                <div class="timeline-item">
+                                    <div class="timeline-date">2025年6月</div>
+                                    <div class="timeline-content">
+                                        <h4>测试二期项目开工建设</h4>
+                                    </div>
+                                </div>
+                                <div class="timeline-item">
+                                    <div class="timeline-date">2025年7月</div>
+                                    <div class="timeline-content">
+                                        <h4>封装项目筹备</h4>
+                                    </div>
+                                </div>
+                                <div class="timeline-item">
+                                    <div class="timeline-date">2025年9月</div>
+                                    <div class="timeline-content">
+                                        <h4>测试二期项目开始量产</h4>
+                                    </div>
+                                </div>
+                                <div class="timeline-item">
+                                    <div class="timeline-date">2025年10月</div>
+                                    <div class="timeline-content">
+                                        <h4>封装项目开工建设</h4>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Join Yixin Section -->
+        <section id="careers" class="careers-section full-screen-desktop">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Join Yixin</h2>
+                    <p class="section-subtitle">Grow with us and create a bright future together</p>
+                </div>
+                
+                <!-- Talent Philosophy (Full Width) -->
+                <div class="philosophy-full-width-row">
+                    <div class="careers-philosophy">
+                        <h3>Talent Philosophy</h3>
+                        <p class="philosophy-text">人才是宜欣科技最宝贵的财富。我们相信每个人都无限的潜能，尊重个体差异、激发员工潜能、让每个人才都能与企业共同成长的高效专业团队。</p>
+                        
+                        <!-- 福利模块 -->
+                        <div class="benefits-container">
+                            <div class="benefit-item">
+                                <h4>五险一金</h4>
+                                <p>为员工提供完善的五险一金保障，包括养老、医疗、失业、工伤、生育保险和住房公积金</p>
+                            </div>
+                            <div class="benefit-item">
+                                <h4>提供住宿</h4>
+                                <p>为员工提供舒适的住宿环境，解决员工的生活后顾之忧</p>
+                            </div>
+                            <div class="benefit-item">
+                                <h4>免费工作餐</h4>
+                                <p>提供营养均衡的工作餐，确保员工在工作期间能够享受到健康的饮食</p>
+                            </div>
+                            <div class="benefit-item">
+                                <h4>年终奖金</h4>
+                                <p>根据公司业绩和个人表现，提供丰厚的年终奖金，激励员工创造更大价值</p>
+                            </div>
+                            <div class="benefit-item">
+                                <h4>节日福利</h4>
+                                <p>在重要节日为员工提供节日礼品和福利，营造温馨的企业文化氛围</p>
+                            </div>
+                            <div class="benefit-item">
+                                <h4>定期体检</h4>
+                                <p>每年组织员工进行健康体检，关注员工身体健康，提供全面的健康保障</p>
+                            </div>
+                            <div class="benefit-item">
+                                <h4>绩效奖金</h4>
+                                <p>设立绩效考核体系，根据员工工作表现提供具有竞争力的绩效奖金</p>
+                            </div>
+                            <div class="benefit-item">
+                                <h4>公司团建</h4>
+                                <p>定期组织多样化团队建设活动，增强团队凝聚力，促进员工交流，提升团队协作能力与员工归属感</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Other Career Content -->
+                <div class="careers-content">
+                    <!-- Recruitment Information -->
+                    <div class="recruitment-info">
+                        <h3>Recruitment Information</h3>
+                        <div class="job-list">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Us Section -->
+        <section id="contact" class="contact-section full-screen-desktop">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Contact Us</h2>
+                    <p class="section-subtitle">欢迎咨询我们的封测业务</p>
+                </div>
+                
+                <div class="contact-content">
+                    <!-- Contact Information -->
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <h3>Headquarters Information</h3>
+                            <div class="info-details">
+                                <div class="info-item">
+                                    <div class="info-icon">●</div>
+                                    <div class="info-text">
+                                        <strong class="company-name-label">Company Name:</strong><span class="company-name-value">Wuxi Yixin Technology Co., Ltd.</span>
+                                    </div>
+                                </div>
+                                <div class="info-item">
+                                    <div class="info-icon">●</div>
+                                    <div class="info-text">
+                                        <strong class="company-address-label">Address:</strong><span class="company-address-value">Building 5, Floor 102, Optoelectronics Industrial Park, Economic and Technological Development Zone, Yixing City, Wuxi, Jiangsu Province</span>
+                                    </div>
+                                </div>
+                                <div class="info-item">
+                                    <div class="info-icon">●</div>
+                                    <div class="info-text">
+                                        <strong class="company-phone-label">Phone:</strong><span class="company-phone-value">0510-80710076</span>
+                                    </div>
+                                </div>
+                                <div class="info-item">
+                                    <div class="info-icon">●</div>
+                                    <div class="info-text">
+                                        <strong class="company-email-label">Email:</strong><span class="company-email-value">liutang@wxyxkj.com.cn</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        
+
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo" onclick="window.location.href='#home'" style="cursor: pointer;">
+                        <img src="宜欣科技公司logo（X宜欣科技）.png" alt="YIXIN TECHNOLOGY 宜欣科技" class="logo">
+                        无锡市宜欣科技有限公司
+                    </div>
+                    <p class="footer-desc">专业的集成电路测试服务提供商，致力于为客户提供高质量的一站式解决方案。</p>
+                    <div class="social-links">
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title">解决方案</h4>
+                    <ul class="footer-links">
+                        <li><a href="#wafer-test">CP测试</a></li>
+                        <li><a href="#final-test">FT测试</a></li>
+                        <li><a href="#reliability-test">可靠性实验</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title">产品介绍</h4>
+                    <ul class="footer-links">
+                        <li><a href="#products">产品介绍</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title">新闻中心</h4>
+                    <ul class="footer-links">
+                        <li><a href="#company-news">公司动态</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title">关于宜欣</h4>
+                    <ul class="footer-links">
+                        <li><a href="#company-profile">公司简介</a></li>
+                        <li><a href="#corporate-culture">企业文化</a></li>
+                        <li><a href="#qualifications">资质认证</a></li>
+                        <li><a href="#development-history">发展历程</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title">加入宜欣</h4>
+                    <ul class="footer-links">
+                        <li><a href="#careers">加入宜欣</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-title">联系我们</h4>
+                    <ul class="footer-links">
+                        <li><a href="#contact">联系我们</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="copyright">
+                    <p>&copy; 2024 无锡市宜欣科技有限公司 版权所有 | 苏ICP备xxxxxxxx号</p>
+                </div>
+                <div class="footer-links-bottom">
+                    <a href="#">隐私政策</a>
+                    <a href="#">使用条款</a>
+                    <a href="#">网站地图</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 弹出搜索栏 -->
+    <div class="search-overlay" id="searchOverlay">
+        <div class="search-popup">
+            <div class="search-popup-header">
+                <h3>搜索</h3>
+                <button class="search-close-btn" id="searchCloseBtn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M18 6L6 18M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+            </div>
+            <div class="search-popup-content">
+                <div class="search-input-container">
+                    <input type="text" placeholder="请输入搜索关键词..." class="search-popup-input" id="searchPopupInput">
+                    <button class="search-popup-btn" id="searchPopupBtn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M21 21L16.514 16.506L21 21ZM19 10.5C19 15.194 15.194 19 10.5 19C5.806 19 2 15.194 2 10.5C2 5.806 5.806 2 10.5 2C15.194 2 19 5.806 19 10.5Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
